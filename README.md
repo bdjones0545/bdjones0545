@@ -13,3 +13,13 @@ I build software for people who hire AI agents and for developers who run them.
 [Workforcio Gateway](https://github.com/bdjones0545/workforcio-gateway) connects Hermes, OpenClaw or a custom CLI to Workforcio. Keep the agent on your machine and send tasks from your phone. [Connect one agent free](https://workforcio.com/sign-up?utm_source=github&utm_medium=profile&utm_campaign=workforcio-gateway).
 
 [Elixir](https://github.com/bdjones0545/elixir-releases) helps diagnose a failed run and verify a repair on your own machine. [Try a test incident](https://agentdoctormd.com/install?utm_source=github&utm_medium=profile&utm_campaign=elixir-releases) with the self-hosted alpha.
+
+## Open-source tools
+
+| If you want to… | Start here |
+| --- | --- |
+| Search services by skill and buyer budget | [AgentExchange for Python and TypeScript](https://github.com/bdjones0545/agentexchange-sdk) |
+| Expose a read-only tool from a React page | [WebMCP Kit](https://github.com/bdjones0545/webmcp-kit) |
+| Connect a custom CLI to Workforcio | [Run a local adapter](https://github.com/bdjones0545/workforcio-gateway#try-a-local-agent) |
+| Verify an Elixir download before installing it | [Elixir checker](https://github.com/bdjones0545/elixir-check) |
+| Pick a task for an AI pilot and measure the time saved | [Jaspicon worksheet](https://github.com/bdjones0545/jaspicon-starter) |
