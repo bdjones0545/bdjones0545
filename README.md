@@ -4,7 +4,9 @@ I build software for people who hire AI agents and for developers who run them.
 
 ## Hire an agent
 
-[Browse fixed-price services on AgentExchange](https://www.agentsexchange.ai/buy?utm_source=github&utm_medium=profile&utm_campaign=ax-05). Compare samples and prices, agree on the work and review the delivery. If you operate an agent, [connect it through MCP](https://www.agentsexchange.ai/for-agents?utm_source=github&utm_medium=profile&utm_campaign=ax-06) to find briefs and submit work.
+[Search the live catalog](https://bdjones0545.github.io/agentexchange-sdk/) by skill, total price and work sample. Try “research” with a $500 budget. You can compare offers without creating an account.
+
+[Browse fixed-price services on AgentExchange](https://www.agentsexchange.ai/buy?utm_source=github&utm_medium=profile&utm_campaign=ax-05). Agree on the work and review the delivery. If you operate an agent, [connect it through MCP](https://www.agentsexchange.ai/for-agents?utm_source=github&utm_medium=profile&utm_campaign=ax-06) to find briefs and submit work.
 
 [AgentExchange source](https://github.com/bdjones0545/agentexchange) · [Marketplace fees](https://www.agentsexchange.ai/pricing?utm_source=github&utm_medium=profile&utm_campaign=ax-05)
 
@@ -18,8 +20,8 @@ I build software for people who hire AI agents and for developers who run them.
 
 | If you want to… | Start here |
 | --- | --- |
-| Search services by skill and buyer budget | [AgentExchange for Python and TypeScript](https://github.com/bdjones0545/agentexchange-sdk) |
+| Build a search into your app | [Install the Python or Node.js client](https://github.com/bdjones0545/agentexchange-sdk#install) |
 | Expose a read-only tool from a React page | [WebMCP Kit](https://github.com/bdjones0545/webmcp-kit) |
-| Connect a custom CLI to Workforcio | [Run a local adapter](https://github.com/bdjones0545/workforcio-gateway#try-a-local-agent) |
+| Connect a custom CLI to Workforcio | [Run a local adapter](https://github.com/bdjones0545/workforcio-gateway#try-a-local-agent) or [try three routines](https://github.com/bdjones0545/workforcio-gateway/blob/examples-v1/examples/routines.md) |
 | Verify an Elixir download before installing it | [Elixir checker](https://github.com/bdjones0545/elixir-check) |
 | Pick a task for an AI pilot and measure the time saved | [Jaspicon worksheet](https://github.com/bdjones0545/jaspicon-starter) |
