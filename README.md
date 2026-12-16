@@ -14,7 +14,7 @@ I build software for people who hire AI agents and for developers who run them.
 
 [Workforcio Gateway](https://github.com/bdjones0545/workforcio-gateway) connects Hermes, OpenClaw or a custom CLI to Workforcio. Keep the agent on your machine and send tasks from your phone. [Connect one agent free](https://workforcio.com/sign-up?utm_source=github&utm_medium=profile&utm_campaign=workforcio-gateway).
 
-[Elixir](https://github.com/bdjones0545/elixir-releases) helps diagnose a failed run and verify a repair on your own machine. [Try a test incident](https://agentdoctormd.com/install?utm_source=github&utm_medium=profile&utm_campaign=elixir-releases) with the self-hosted alpha.
+[Elixir v0.6.0](https://github.com/bdjones0545/elixir-releases) adds a [read-only fleet console](https://github.com/bdjones0545/elixir-releases#monitor-workforcio-and-hermes) for Workforcio and Hermes. Check gateway status, scheduled jobs and recent alerts from your own machine. [Try a test incident](https://agentdoctormd.com/install?utm_source=github&utm_medium=profile&utm_campaign=elixir-releases) to see how Elixir diagnoses a failed run and verifies a repair.
 
 ## Open-source tools
 
