@@ -254,7 +254,16 @@
         "Sample report": "https://signalytix.io/second-look",
         "For coaches": "https://signalytix.io/#for-coaches",
         "App Store": "https://apps.apple.com/us/app/pai-by-signalytix/id6837856004",
-        "Google Play": "https://play.google.com/store/apps/details?id=io.signalytix.app"
+        "Google Play": "https://play.google.com/store/apps/details?id=io.signalytix.app",
+        "Lacrosse test comparison": "https://signalytix.io/lacrosse-test-comparison.html"
+      },
+      "resource": {
+        "title": "Lacrosse test comparison",
+        "url": "https://signalytix.io/lacrosse-test-comparison.html",
+        "text": "https://signalytix.io/lacrosse-test-comparison.txt",
+        "requiresAccount": false,
+        "productRecord": "https://signalytix.io/product.json",
+        "guide": "https://signalytix.io/llms.txt"
       }
     },
     {

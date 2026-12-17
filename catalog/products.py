@@ -110,6 +110,7 @@ resources = {'agentexchange': {'AI agent fee calculator': 'https://www.agentsexc
  'littleagent': {'Personal assistant prompt builder': 'https://littleagent.io/personal-assistant-prompts.html'},
  'neon-county': {'Neon County controls': 'https://neon-county.vercel.app/neon-county-controls.html'},
  'restoremotion': {'Mobility session log': 'https://restoremotion.ai/mobility-session-log.html'},
+ 'signalytix': {'Lacrosse test comparison': 'https://signalytix.io/lacrosse-test-comparison.html'},
  'trainchat': {'Workout planner': 'https://www.trainchat.ai/workout-planner.html'},
  'trainefficiency': {'Gym capacity calculator': 'https://www.trainefficiency.com/gym-capacity-calculator.html'},
  'workforcio': {'AI agent handoff template': 'https://workforcio.com/agent-handoff-template.html'},
