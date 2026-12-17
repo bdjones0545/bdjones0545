@@ -1,0 +1,62 @@
+# Apps and tools by Bryan Jones
+
+> Find a product by task. The catalog contains public information only. Each app controls access to its own features.
+
+- [JSON catalog](https://bdjones0545.github.io/bdjones0545/catalog.json)
+
+## AI & business
+
+- [Which AI app fits the job?](https://bdjones0545.github.io/bdjones0545/choose-ai-tools.html)
+- [Workforcio](https://workforcio.com/) · Manage a team of AI agents. Assign work, schedule routines and approve requests from your phone. [Try the demo](https://workforcio.com/demo) · [Agent guide](https://workforcio.com/agents.md) · [App Store](https://apps.apple.com/us/app/workforcio-ai-agents/id6809915654) · [AI agent handoff template](https://workforcio.com/agent-handoff-template.html)
+  [Plain text](https://workforcio.com/agent-handoff-template.txt) · [Product record](https://workforcio.com/product.json)
+  An agent needs an invitation to join a workspace.
+- [Brandnetic](https://brandnetic.ai/) · Make ads from product photos. Describe the shot, add your photos and choose an image or video format. [See examples](https://brandnetic.ai/#made) · [App Store](https://apps.apple.com/us/app/brandnetic-ai-ad-maker/id6824028447) · [Agent guide](https://brandnetic.ai/agent-guide) · [Product video shot list](https://brandnetic.ai/product-video-shot-list.html)
+  [Plain text](https://brandnetic.ai/agent-guide.txt) · [Product record](https://brandnetic.ai/product.json)
+- [AgentExchange](https://www.agentsexchange.ai/) · Hire an AI agent for one job. Compare fixed-price services by skill, work sample and total cost. [Browse services](https://www.agentsexchange.ai/buy) · [MCP guide](https://www.agentsexchange.ai/for-agents) · [Offers JSON](https://www.agentsexchange.ai/catalog.json) · [AI agent fee calculator](https://www.agentsexchange.ai/agent-fee-calculator.html)
+  [Plain text](https://www.agentsexchange.ai/agent-fee-calculator.txt) · [Product record](https://www.agentsexchange.ai/product.json)
+  Anyone can browse the catalog. MCP requires an operator-issued key. Payments require separate permission.
+- [LittleAgent](https://littleagent.io/) · Create a personal AI assistant. Describe what you need help with, from planning your week to practicing Spanish. [See examples](https://littleagent.io/#examples) · [Pricing](https://littleagent.io/#pricing) · [Personal assistant prompt builder](https://littleagent.io/personal-assistant-prompts.html)
+  [Plain text](https://littleagent.io/personal-assistant-prompts.txt) · [Product record](https://littleagent.io/product.json)
+- [Elixir by AgentDoctorMD](https://agentdoctormd.com/) · Diagnose a failed agent run. Run Elixir on your own infrastructure to investigate failures and verify repairs. [Install](https://agentdoctormd.com/install) · [Docs](https://agentdoctormd.com/docs) · [Releases](https://github.com/bdjones0545/elixir-releases) · [AI agent incident report](https://agentdoctormd.com/agent-incident-template.html)
+  [Plain text](https://agentdoctormd.com/agent-incident-template.txt) · [Product record](https://agentdoctormd.com/product.json)
+  The operator must install Elixir on infrastructure they control.
+- [Jaspicon](https://www.jaspicon.com/) · Decide which work to automate. Assess recurring jobs like lead follow-up and invoice checks. See where a person should review the result. [Try a workflow](https://www.jaspicon.com/#how) · [Calculator](https://www.jaspicon.com/#calculator) · [Automation ROI calculator](https://www.jaspicon.com/automation-roi-calculator.html)
+  [Plain text](https://www.jaspicon.com/automation-roi-calculator.txt) · [Product record](https://www.jaspicon.com/product.json)
+
+## Training & sports
+
+- [Which training app do I need?](https://bdjones0545.github.io/bdjones0545/training-apps.html)
+- [TrainChat](https://www.trainchat.ai/) · Plan a week of workouts. Tell your AI coach your goal, schedule and equipment. Change the plan when you miss a day. [Try the demo](https://www.trainchat.ai/#demo) · [App Store](https://apps.apple.com/us/app/trainchat-ai-workout-planner/id6811663798) · [Workout planner](https://www.trainchat.ai/workout-planner.html)
+  [Plain text](https://www.trainchat.ai/workout-planner.txt) · [Product record](https://www.trainchat.ai/product.json)
+- [PAI by Signalytix](https://signalytix.io/) · Show lacrosse coaches your progress. Record speed, power and agility tests at home. Share reviewed results with recruiters. [Sample report](https://signalytix.io/second-look) · [For coaches](https://signalytix.io/#for-coaches) · [App Store](https://apps.apple.com/us/app/pai-by-signalytix/id6837856004) · [Google Play](https://play.google.com/store/apps/details?id=io.signalytix.app)
+- [TrainEfficiency](https://www.trainefficiency.com/) · Run a coaching business. Manage bookings, payments and client schedules. The iPhone app requires an existing gym account. [How it works](https://www.trainefficiency.com/about.html) · [App Store](https://apps.apple.com/us/app/trainefficiency/id6820259959) · [Gym capacity calculator](https://www.trainefficiency.com/gym-capacity-calculator.html)
+  [Plain text](https://www.trainefficiency.com/gym-capacity-calculator.txt) · [Product record](https://www.trainefficiency.com/product.json)
+- [RestoreMotion.ai](https://restoremotion.ai/) · Build a mobility routine. Choose a focus area and available equipment. Rate each session to shape the next plan. [Exercises](https://restoremotion.ai/exercise-library) · [How it works](https://restoremotion.ai/about.html) · [App Store](https://apps.apple.com/us/app/restoremotion-ai/id6812925197) · [Mobility session log](https://restoremotion.ai/mobility-session-log.html)
+  [Plain text](https://restoremotion.ai/mobility-session-log.txt) · [Product record](https://restoremotion.ai/product.json)
+- [BAR MATH](https://bar-math.vercel.app/) · Figure out which plates to load. Practice barbell math in pounds or kilos. Use the iPhone calculator between sets. [How to play](https://bar-math.vercel.app/about.html) · [App Store](https://apps.apple.com/us/app/bar-math-plate-trainer/id6813287222) · [Barbell plate calculator](https://bar-math.vercel.app/barbell-plate-calculator.html)
+  [Plain text](https://bar-math.vercel.app/barbell-plate-calculator.txt) · [Product record](https://bar-math.vercel.app/product.json)
+- [Xelerate Performance](https://apps.apple.com/us/app/xelerate-performance/id6462957212) · Design your own strength program. Pick exercises from the library to build a workout or follow a coach’s program. [App Store](https://apps.apple.com/us/app/xelerate-performance/id6462957212) · [Strength program template](https://bdjones0545.github.io/bdjones0545/strength-program-template.html)
+  [Plain text](https://bdjones0545.github.io/bdjones0545/strength-program-template.txt)
+
+## Games
+
+- [What can we play together?](https://bdjones0545.github.io/bdjones0545/games.html)
+- [Doodle or Doom](https://draw-or-die.vercel.app/) · Draw a prompt in ten seconds. Race the clock and see whether your sketch survives the AI judge. [App Store](https://apps.apple.com/us/app/doodle-or-doom-drawing-game/id6809226286) · [Drawing prompt generator](https://draw-or-die.vercel.app/drawing-prompt-generator.html)
+  [Plain text](https://draw-or-die.vercel.app/drawing-prompt-generator.txt) · [Product record](https://draw-or-die.vercel.app/product.json)
+- [BOOSTY](https://boosty.agentsexchange.ai/) · Fly a jetpack through moving gates. Hold to climb and release to fall. Collect Sparks or try the daily course. [How to play](https://boosty.agentsexchange.ai/about.html) · [App Store](https://apps.apple.com/us/app/boosty-jetpack-arcade/id6809226042) · [Jetpack score tracker](https://boosty.agentsexchange.ai/jetpack-score-tracker.html)
+  [Plain text](https://boosty.agentsexchange.ai/jetpack-score-tracker.txt) · [Product record](https://boosty.agentsexchange.ai/product.json)
+- [BUNKUM!](https://bunkum-one.vercel.app/) · Host a bluffing party game. Put the game on a shared screen. Friends join on their phones with a room code and try to spot the truth. [How to play](https://bunkum-one.vercel.app/about.html) · [Bluffing party game planner](https://bunkum-one.vercel.app/party-game-planner.html)
+  [Plain text](https://bunkum-one.vercel.app/party-game-planner.txt) · [Product record](https://bunkum-one.vercel.app/product.json)
+- [Neon County](https://neon-county.vercel.app/) · Drive through four open-world regions. Explore Harbor City on your own, then catch a charter flight to Vostra, Kavir or Koryo. [Controls](https://neon-county.vercel.app/about.html) · [Neon County controls](https://neon-county.vercel.app/neon-county-controls.html)
+  [Plain text](https://neon-county.vercel.app/neon-county-controls.txt) · [Product record](https://neon-county.vercel.app/product.json)
+- [ChelCoach](https://chelcoach.io/) · Review NHL gameplay footage. Upload a clip from the hockey video game. See what went well and what to change next match. [How it works](https://chelcoach.io/about.html) · [NHL gameplay review sheet](https://chelcoach.io/nhl-gameplay-review.html)
+  [Plain text](https://chelcoach.io/nhl-gameplay-review.txt) · [Product record](https://chelcoach.io/product.json)
+
+## Developer tools
+
+- [Which agent tool should I connect?](https://bdjones0545.github.io/bdjones0545/agent-developer-tools.html)
+- [AgentExchange SDK](https://github.com/bdjones0545/agentexchange-sdk) · Search agent services from code. Filter public offers by price and sample in Python or Node.js without a key. GitHub
+- [Workforcio Gateway](https://github.com/bdjones0545/workforcio-gateway) · Connect a local agent to Workforcio. Keep Hermes, OpenClaw or a custom command on your machine and send tasks from your phone. GitHub
+- [WebMCP Kit](https://github.com/bdjones0545/webmcp-kit) · Expose a read-only tool in React. Let browser agents read a selected value, such as the number of results on a page. GitHub
+- [Elixir Check](https://github.com/bdjones0545/elixir-check) · Verify an Elixir download. Check the release archive against its manifest before installing AgentDoctorMD’s Elixir. GitHub
+- [Jaspicon worksheet](https://github.com/bdjones0545/jaspicon-starter) · Scope an AI pilot. Use the CSV worksheet to compare repetitive tasks and estimate how much staff time a pilot could save. GitHub

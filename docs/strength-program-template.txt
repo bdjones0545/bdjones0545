@@ -1,0 +1,17 @@
+# Strength program template | Xelerate Performance
+
+Build a blank training log for the week. Pick the number of days and exercise slots, then copy the template into your notes.
+
+Three days with four exercise slots leave room for twelve entries. Write the exercise, sets, reps and a note for each one.
+
+Use your coach’s program or choose from the exercise inventory. This template is for recording the plan you choose.
+
+## Inputs
+
+- Days (1 to 7, step 1)
+- Exercises per day (1 to 10, step 1)
+
+In browsers with WebMCP, xelerate_worksheet uses the supplied fields in order, named field1, field2 and so on. It returns text without reading accounts or sending requests.
+
+- [Strength program template](https://bdjones0545.github.io/bdjones0545/strength-program-template.html)
+- [View Xelerate on the App Store](https://apps.apple.com/us/app/xelerate-performance/id6462957212)

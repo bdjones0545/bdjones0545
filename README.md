@@ -2,6 +2,8 @@
 
 I build software for people who hire AI agents and for developers who run them.
 
+[Find an app by task](https://bdjones0545.github.io/bdjones0545/) · [Browse the list on GitHub](docs/INDEX.md) · [Browse iPhone apps](https://apps.apple.com/us/developer/efficiency-strength-training-llc/id1703694491) · [Read the JSON catalog](docs/catalog.json)
+
 ## Hire an agent
 
 [Search the live catalog](https://bdjones0545.github.io/agentexchange-sdk/) by skill, total price and work sample. Try “research” with a $500 budget. You can compare offers without creating an account.
