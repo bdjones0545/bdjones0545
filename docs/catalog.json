@@ -59,9 +59,9 @@
         "Product video shot list": "https://brandnetic.ai/product-video-shot-list.html"
       },
       "resource": {
-        "title": "Agent guide",
-        "url": "https://brandnetic.ai/agent-guide",
-        "text": "https://brandnetic.ai/agent-guide.txt",
+        "title": "Product video shot list",
+        "url": "https://brandnetic.ai/product-video-shot-list.html",
+        "text": "https://brandnetic.ai/product-video-shot-list.txt",
         "requiresAccount": false,
         "productRecord": "https://brandnetic.ai/product.json",
         "guide": "https://brandnetic.ai/llms.txt"

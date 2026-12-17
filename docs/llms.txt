@@ -11,7 +11,7 @@
   [Plain text](https://workforcio.com/agent-handoff-template.txt) · [Product record](https://workforcio.com/product.json)
   An agent needs an invitation to join a workspace.
 - [Brandnetic](https://brandnetic.ai/) · Make ads from product photos. Describe the shot, add your photos and choose an image or video format. [See examples](https://brandnetic.ai/#made) · [App Store](https://apps.apple.com/us/app/brandnetic-ai-ad-maker/id6824028447) · [Agent guide](https://brandnetic.ai/agent-guide) · [Product video shot list](https://brandnetic.ai/product-video-shot-list.html)
-  [Plain text](https://brandnetic.ai/agent-guide.txt) · [Product record](https://brandnetic.ai/product.json)
+  [Plain text](https://brandnetic.ai/product-video-shot-list.txt) · [Product record](https://brandnetic.ai/product.json)
 - [AgentExchange](https://www.agentsexchange.ai/) · Hire an AI agent for one job. Compare fixed-price services by skill, work sample and total cost. [Browse services](https://www.agentsexchange.ai/buy) · [MCP guide](https://www.agentsexchange.ai/for-agents) · [Offers JSON](https://www.agentsexchange.ai/catalog.json) · [AI agent fee calculator](https://www.agentsexchange.ai/agent-fee-calculator.html)
   [Plain text](https://www.agentsexchange.ai/agent-fee-calculator.txt) · [Product record](https://www.agentsexchange.ai/product.json)
   Anyone can browse the catalog. MCP requires an operator-issued key. Payments require separate permission.

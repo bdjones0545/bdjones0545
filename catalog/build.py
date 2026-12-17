@@ -53,7 +53,7 @@ def tile(a):
 def build():
     for a in products:
         if a['id'] not in resources: continue
-        title, url = next(iter(resources[a['id']].items()))
+        [(title, url)] = [(label, link) for label, link in resources[a['id']].items() if link.endswith('.html')]
         a['resource'] = {'title':title,'url':url,'text':url.removesuffix('.html')+'.txt','requiresAccount':False}
         if a['id']!='xelerate':
             a['resource']['productRecord']=a['url']+'product.json'
